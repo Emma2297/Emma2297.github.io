@@ -122,7 +122,7 @@ section.block h2::before{content:"";width:3px;height:1.05em;background:var(--acc
   <div class="wrap prose">
     <h2>About Me</h2>
     <p>I am a Ph.D. candidate in Computer Science at <strong>Toronto Metropolitan University</strong>, advised by Prof. Alireza Sadeghian in the AI2 Lab. My research is on <strong>reinforcement learning for reasoning</strong> and <strong>large language model post-training</strong>.</p>
-    <p>Concretely, I work on <strong>GRPO/RLVR policy optimization</strong>, <strong>reward and verifier design over reasoning traces</strong>, and the <strong>reliability of automatic evaluation</strong> for reasoning models &mdash; including evidence that reward improvement under RLVR can overstate genuine reasoning gains. I care about telling real reasoning improvements apart from reward and evaluation artifacts.</p>
+    <p> I work on <strong>GRPO/RLVR policy optimization</strong>, <strong>reward and verifier design over reasoning traces</strong>, and the <strong>reliability of automatic evaluation</strong> for reasoning models &mdash; including evidence that reward improvement under RLVR can overstate genuine reasoning gains. I care about telling real reasoning improvements apart from reward and evaluation artifacts.</p>
     <p>Before this I spent a summer at <strong>Microsoft</strong> as an Applied Science Researcher, training 1.5B&ndash;7B foundation models across 20,000 RL steps on multi-GPU Azure infrastructure. I hold an M.A.Sc. in Electrical &amp; Computer Engineering from Toronto Metropolitan University and a B.Sc. from the University of Tehran.</p>
     <p>I expect to defend in 2027 and am open to industry research roles in LLM post-training, reasoning and evaluation.</p>
     <div class="chips">
@@ -161,12 +161,10 @@ section.block h2::before{content:"";width:3px;height:1.05em;background:var(--acc
       <div class="top"><span class="org">Microsoft</span><span class="when">May 2025 &ndash; Aug 2025</span></div>
       <div class="rolename">Applied Science Researcher &mdash; Ph.D. Research Intern &middot; Montreal, QC</div>
       <ul>
-        <li>Designed and trained RLVR post-training pipelines on Qwen models (1.5B/3B/7B) that emit an explicit reasoning trace before the final output, running 20,000 RL steps on Azure AI and improving task accuracy (CheXbert-F1 +21%) and text quality (ROUGE-L +10%) over the 3,000-step checkpoint.</li>
+        <li>Designed and trained RLVR post-training pipelines that emit an explicit reasoning trace before the final output</li>
         <li>Designed verifiable reward functions over the reasoning trace as well as the final answer, isolating how much of the policy's improvement came from better reasoning rather than better surface form.</li>
         <li>Diagnosed a train/eval mismatch in the reasoning-delimiter stop tokens that was silently inflating metrics; corrected it, cut evaluation runtime by 60%, and showed that a previously adopted reward-reweighting strategy produced no real gain, preventing a false-positive conclusion.</li>
-        <li>Built an automated multi-metric evaluation pipeline covering ROUGE, CheXbert-F1, well-formedness and reasoning faithfulness, comparing 12+ checkpoints across RL training phases in Weights &amp; Biases.</li>
-        <li>Implemented multi-GPU training and inference with DeepSpeed ZeRO-2/3 and bf16.</li>
-      </ul>
+        
     </div>
 
     <div class="entry">
